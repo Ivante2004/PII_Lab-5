@@ -1,0 +1,6 @@
+great-expectations==1.5.11
+pandas==2.1.4
+numpy==1.26.4
+pyarrow==19.0.1
+pytest==8.4.2
+ruff==0.13.2
